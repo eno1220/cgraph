@@ -1,0 +1,16 @@
+---
+source: tests/parser_test.rs
+expression: "skeleton(language, &[])"
+---
+sample.kt
+   1 package client
+   4 interface Renderer
+   5 fun render(): Int
+   8 class View : Renderer
+   9 override fun render(): Int
+  11 fun refresh(): Int
+  16 fun runKotlin(view: View): Int
+
+value.kt
+   1 package support
+   3 fun helper(): Int

@@ -1,0 +1,12 @@
+---
+source: tests/parser_test.rs
+expression: "skeleton(language, &[])"
+---
+Sample.swift
+   3 protocol Renderer
+   4 func render() -> Int
+   7 struct View: Renderer
+   8 func render() -> Int
+  14 func refresh() -> Int
+  19 func helper() -> Int
+  20 func runSwift(view: View) -> Int

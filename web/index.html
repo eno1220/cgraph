@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>cgraph</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/vendor/cytoscape.min.js"></script>
+  <script defer src="/vendor/cytoscape-dagre.min.js"></script>
+  <script defer src="/vendor/highlight.min.js"></script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="workspace">
+    <h1>cgraph</h1>
+    <span id="project"></span>
+    <span id="resolver-mode" hidden></span>
+    <button id="settings-open" type="button">Settings</button>
+  </header>
+  <main class="layout">
+    <section id="graph-pane" class="pane" aria-label="Dependency graph">
+      <div class="graph-tools">
+        <div class="toolbar">
+          <div class="search">
+            <input id="search" type="search" role="combobox" aria-label="Find a symbol"
+              aria-expanded="false" aria-controls="matches" aria-autocomplete="list"
+              placeholder="Find a symbol…" autocomplete="off" spellcheck="false">
+            <ul id="matches" role="listbox" aria-label="Matching symbols" hidden></ul>
+          </div>
+          <div class="graph-actions">
+            <button id="expand" type="button" title="Graph shortcuts: Left, Right or Space" disabled>Expand</button>
+            <button id="fit" type="button">Fit graph</button>
+            <button id="reset-graph" type="button" aria-label="Reset graph" title="Collapse all graph nodes" disabled>Reset</button>
+            <a id="graph-zed" class="button" role="link" aria-disabled="true" tabindex="-1" hidden>Open in Zed</a>
+          </div>
+        </div>
+        <div class="graph-filters">
+          <div class="edge-controls">
+            <div class="edge-filters" role="group" aria-label="Edge types">
+              <label class="edge calls"><input type="checkbox" value="calls" checked>Calls</label>
+              <label class="edge types"><input type="checkbox" value="uses_type" checked>Types</label>
+              <label class="edge implements"><input type="checkbox" value="implements" checked>Implements</label>
+              <label class="edge imports"><input type="checkbox" value="imports" checked>Imports</label>
+            </div>
+            <select id="direction" aria-label="Highlight calls for the selected node">
+              <option value="all">All connections</option>
+              <option value="in">Callers</option>
+              <option value="out">Callees</option>
+            </select>
+          </div>
+          <div class="focus-controls">
+            <button id="focus-graph" type="button" title="Show dependencies around the selected node" disabled>Focus</button>
+            <label for="focus-depth">Depth</label>
+            <select id="focus-depth" title="Number of dependency steps from the focus">
+              <option value="0">0</option>
+              <option value="1">1</option>
+              <option value="2" selected>2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+            </select>
+            <button id="full-graph" type="button" hidden>Full graph</button>
+          </div>
+        </div>
+      </div>
+      <div class="canvas">
+        <div id="graph" role="group" tabindex="0" aria-label="Interactive graph canvas" aria-describedby="graph-keys"></div>
+        <span id="graph-keys" class="visually-hidden">Use Left and Right to navigate the hierarchy,
+          Up and Down to move between visible nodes, or Space to toggle the selected node.</span>
+        <span id="graph-selection" class="visually-hidden" role="status"></span>
+        <p id="graph-status" role="status">Loading graph…</p>
+      </div>
+      <footer aria-live="polite"><span id="graph-count"></span></footer>
+    </section>
+    <div id="splitter" role="separator" tabindex="0" aria-label="Resize graph pane"
+      aria-controls="graph-pane" aria-orientation="vertical" aria-valuenow="56"></div>
+    <section id="source-pane" class="pane" aria-label="Source viewer">
+      <div class="toolbar source-tools">
+        <div class="source-history" role="group" aria-label="Source history">
+          <button id="source-back" type="button" aria-label="Back" title="Back" disabled>←</button>
+          <button id="source-forward" type="button" aria-label="Forward" title="Forward" disabled>→</button>
+        </div>
+        <span id="file-path">Source</span>
+        <div id="editor-picker">
+          <button id="open-editor" type="button" aria-expanded="false"
+            aria-controls="editor-options" disabled>Open in <span aria-hidden="true">▾</span></button>
+          <div id="editor-options" hidden>
+            <a id="zed" class="button" aria-disabled="true" tabindex="-1">Zed</a>
+            <button id="neovim" type="button">Neovim</button>
+          </div>
+        </div>
+      </div>
+      <div id="source" class="source-code" tabindex="0" aria-label="Source code">
+        <p id="source-status" role="status">Select a node to view its source.</p>
+        <div id="source-lines" hidden>
+          <div id="source-mark" aria-hidden="true" hidden></div>
+          <pre id="line-numbers" aria-hidden="true"></pre>
+          <pre id="source-text"><code></code></pre>
+        </div>
+      </div>
+      <footer id="source-count" aria-live="polite"></footer>
+    </section>
+  </main>
+  <dialog id="settings" aria-labelledby="settings-title">
+    <form id="settings-form">
+      <h2 id="settings-title">Settings</h2>
+      <div class="settings-fields">
+        <label for="settings-app-theme">App theme</label>
+        <select id="settings-app-theme">
+          <option value="system">Follow system</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+        <label for="settings-font">Font</label>
+        <input id="settings-font" type="text" list="source-fonts" maxlength="80"
+          placeholder="System monospace" spellcheck="false" autocomplete="off" autofocus>
+        <datalist id="source-fonts">
+          <option value="SF Mono"></option>
+          <option value="Menlo"></option>
+          <option value="Monaco"></option>
+          <option value="Consolas"></option>
+          <option value="JetBrains Mono"></option>
+          <option value="Fira Code"></option>
+          <option value="Courier New"></option>
+        </datalist>
+        <label for="settings-size">Font size (px)</label>
+        <input id="settings-size" type="number" min="10" max="32" step="1" required>
+        <label for="settings-theme">Code theme</label>
+        <select id="settings-theme">
+          <option value="auto">Match app</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </div>
+      <pre id="source-preview" class="source-code" aria-label="Code preview"><code><span class="hljs-comment">// Preview</span>
+<span class="hljs-keyword">fn</span> <span class="hljs-title">answer</span>() -&gt; <span class="hljs-type">i32</span> {
+    <span class="hljs-number">42</span>
+}</code></pre>
+      <div class="settings-actions">
+        <button id="settings-cancel" type="button">Cancel</button>
+        <button type="submit" class="settings-save">Save</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="toast" role="status" hidden>
+    <span id="toast-message"></span>
+    <input id="copy-command" aria-label="Neovim command" readonly hidden>
+    <button id="dismiss" type="button">Dismiss</button>
+  </div>
+</body>
+</html>

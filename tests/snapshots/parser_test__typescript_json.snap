@@ -1,0 +1,197 @@
+---
+source: tests/parser_test.rs
+expression: "serde_json::to_string_pretty(&json).unwrap()"
+---
+[
+  {
+    "children": [
+      "helper.ts::helper#1"
+    ],
+    "doc_comment": null,
+    "file_path": "helper.ts",
+    "id": "helper.ts::<file>#1",
+    "kind": "module",
+    "language": "typescript",
+    "name": "helper.ts",
+    "parent": null,
+    "qualified_name": "helper.ts",
+    "signature": "",
+    "span": {
+      "end_byte": 55,
+      "end_col": 0,
+      "end_line": 4,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "helper.ts",
+    "id": "helper.ts::helper#1",
+    "kind": "function",
+    "language": "typescript",
+    "name": "helper",
+    "parent": "helper.ts::<file>#1",
+    "qualified_name": "helper",
+    "signature": "export function helper(): string",
+    "span": {
+      "end_byte": 54,
+      "end_col": 1,
+      "end_line": 3,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [
+      "sample.tsx::Renderer#3",
+      "sample.tsx::Label#7",
+      "sample.tsx::View#9",
+      "sample.tsx::runTs#15"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.tsx",
+    "id": "sample.tsx::<file>#1",
+    "kind": "module",
+    "language": "typescript",
+    "name": "sample.tsx",
+    "parent": null,
+    "qualified_name": "sample.tsx",
+    "signature": "",
+    "span": {
+      "end_byte": 259,
+      "end_col": 0,
+      "end_line": 16,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [
+      "sample.tsx::Renderer::render#4"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.tsx",
+    "id": "sample.tsx::Renderer#3",
+    "kind": "trait",
+    "language": "typescript",
+    "name": "Renderer",
+    "parent": "sample.tsx::<file>#1",
+    "qualified_name": "Renderer",
+    "signature": "export interface Renderer",
+    "span": {
+      "end_byte": 88,
+      "end_col": 1,
+      "end_line": 5,
+      "start_byte": 39,
+      "start_col": 0,
+      "start_line": 3
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.tsx",
+    "id": "sample.tsx::Renderer::render#4",
+    "kind": "method",
+    "language": "typescript",
+    "name": "render",
+    "parent": "sample.tsx::Renderer#3",
+    "qualified_name": "Renderer::render",
+    "signature": "render(): string",
+    "span": {
+      "end_byte": 85,
+      "end_col": 18,
+      "end_line": 4,
+      "start_byte": 69,
+      "start_col": 2,
+      "start_line": 4
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.tsx",
+    "id": "sample.tsx::Label#7",
+    "kind": "type_alias",
+    "language": "typescript",
+    "name": "Label",
+    "parent": "sample.tsx::<file>#1",
+    "qualified_name": "Label",
+    "signature": "export type Label = string;",
+    "span": {
+      "end_byte": 117,
+      "end_col": 27,
+      "end_line": 7,
+      "start_byte": 90,
+      "start_col": 0,
+      "start_line": 7
+    }
+  },
+  {
+    "children": [
+      "sample.tsx::View::render#10"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.tsx",
+    "id": "sample.tsx::View#9",
+    "kind": "class",
+    "language": "typescript",
+    "name": "View",
+    "parent": "sample.tsx::<file>#1",
+    "qualified_name": "View",
+    "signature": "export class View implements Renderer",
+    "span": {
+      "end_byte": 205,
+      "end_col": 1,
+      "end_line": 13,
+      "start_byte": 119,
+      "start_col": 0,
+      "start_line": 9
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.tsx",
+    "id": "sample.tsx::View::render#10",
+    "kind": "method",
+    "language": "typescript",
+    "name": "render",
+    "parent": "sample.tsx::View#9",
+    "qualified_name": "View::render",
+    "signature": "render(): Label",
+    "span": {
+      "end_byte": 203,
+      "end_col": 3,
+      "end_line": 12,
+      "start_byte": 161,
+      "start_col": 2,
+      "start_line": 10
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.tsx",
+    "id": "sample.tsx::runTs#15",
+    "kind": "function",
+    "language": "typescript",
+    "name": "runTs",
+    "parent": "sample.tsx::<file>#1",
+    "qualified_name": "runTs",
+    "signature": "export const runTs = () =>",
+    "span": {
+      "end_byte": 258,
+      "end_col": 51,
+      "end_line": 15,
+      "start_byte": 207,
+      "start_col": 0,
+      "start_line": 15
+    }
+  }
+]

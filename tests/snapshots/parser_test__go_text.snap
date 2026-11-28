@@ -1,0 +1,20 @@
+---
+source: tests/parser_test.rs
+expression: "skeleton(language, &[])"
+---
+sample.go
+   1 package stats
+   5 type Count int
+    // Counter stores the current value.
+   8 type Counter struct {
+         value Count
+         limit Count
+     }
+  13 type Value interface {
+         Read() Count
+     }
+  14 Read() Count
+  17 func New(limit Count) *Counter
+  21 func (c *Counter) Read() Count
+  25 func (c *Counter) Add(n Count)
+  32 func Show(c *Counter)

@@ -1,0 +1,282 @@
+---
+source: tests/parser_test.rs
+expression: "serde_json::to_string_pretty(&json).unwrap()"
+---
+[
+  {
+    "children": [
+      "sample.cpp::stats#3"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::<file>#1",
+    "kind": "module",
+    "language": "cpp",
+    "name": "sample.cpp",
+    "parent": null,
+    "qualified_name": "sample.cpp",
+    "signature": "",
+    "span": {
+      "end_byte": 572,
+      "end_col": 0,
+      "end_line": 40,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [
+      "sample.cpp::stats::Item#5",
+      "sample.cpp::stats::Base#9",
+      "sample.cpp::stats::Counter#15",
+      "sample.cpp::stats::Count#28",
+      "sample.cpp::stats::identity#30",
+      "sample.cpp::stats::total#35"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::stats#3",
+    "kind": "module",
+    "language": "cpp",
+    "name": "stats",
+    "parent": "sample.cpp::<file>#1",
+    "qualified_name": "stats",
+    "signature": "namespace stats",
+    "span": {
+      "end_byte": 571,
+      "end_col": 1,
+      "end_line": 39,
+      "start_byte": 20,
+      "start_col": 0,
+      "start_line": 3
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::stats::Item#5",
+    "kind": "struct",
+    "language": "cpp",
+    "name": "Item",
+    "parent": "sample.cpp::stats#3",
+    "qualified_name": "stats::Item",
+    "signature": "struct Item {\n    int value;\n}",
+    "span": {
+      "end_byte": 69,
+      "end_col": 1,
+      "end_line": 7,
+      "start_byte": 39,
+      "start_col": 0,
+      "start_line": 5
+    }
+  },
+  {
+    "children": [
+      "sample.cpp::stats::Base::value#11"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::stats::Base#9",
+    "kind": "class",
+    "language": "cpp",
+    "name": "Base",
+    "parent": "sample.cpp::stats#3",
+    "qualified_name": "stats::Base",
+    "signature": "class Base {\npublic:\n    virtual int value() const = 0;\n}",
+    "span": {
+      "end_byte": 129,
+      "end_col": 1,
+      "end_line": 12,
+      "start_byte": 72,
+      "start_col": 0,
+      "start_line": 9
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::stats::Base::value#11",
+    "kind": "method",
+    "language": "cpp",
+    "name": "value",
+    "parent": "sample.cpp::stats::Base#9",
+    "qualified_name": "stats::Base::value",
+    "signature": "virtual int value() const = 0;",
+    "span": {
+      "end_byte": 127,
+      "end_col": 34,
+      "end_line": 11,
+      "start_byte": 97,
+      "start_col": 4,
+      "start_line": 11
+    }
+  },
+  {
+    "children": [
+      "sample.cpp::stats::Counter::Counter#17",
+      "sample.cpp::stats::Counter::value#18",
+      "sample.cpp::stats::Counter::bump#19",
+      "sample.cpp::stats::Counter::bump#24"
+    ],
+    "doc_comment": "/// Counter with a configurable initial value.",
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::stats::Counter#15",
+    "kind": "class",
+    "language": "cpp",
+    "name": "Counter",
+    "parent": "sample.cpp::stats#3",
+    "qualified_name": "stats::Counter",
+    "signature": "class Counter : public Base",
+    "span": {
+      "end_byte": 363,
+      "end_col": 1,
+      "end_line": 22,
+      "start_byte": 179,
+      "start_col": 0,
+      "start_line": 15
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::stats::Counter::Counter#17",
+    "kind": "method",
+    "language": "cpp",
+    "name": "Counter",
+    "parent": "sample.cpp::stats::Counter#15",
+    "qualified_name": "stats::Counter::Counter",
+    "signature": "explicit Counter(int value) : current(value)",
+    "span": {
+      "end_byte": 268,
+      "end_col": 51,
+      "end_line": 17,
+      "start_byte": 221,
+      "start_col": 4,
+      "start_line": 17
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::stats::Counter::value#18",
+    "kind": "method",
+    "language": "cpp",
+    "name": "value",
+    "parent": "sample.cpp::stats::Counter#15",
+    "qualified_name": "stats::Counter::value",
+    "signature": "int value() const override",
+    "span": {
+      "end_byte": 319,
+      "end_col": 50,
+      "end_line": 18,
+      "start_byte": 273,
+      "start_col": 4,
+      "start_line": 18
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::stats::Counter::bump#19",
+    "kind": "method",
+    "language": "cpp",
+    "name": "bump",
+    "parent": "sample.cpp::stats::Counter#15",
+    "qualified_name": "stats::Counter::bump",
+    "signature": "int bump();",
+    "span": {
+      "end_byte": 335,
+      "end_col": 15,
+      "end_line": 19,
+      "start_byte": 324,
+      "start_col": 4,
+      "start_line": 19
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::stats::Counter::bump#24",
+    "kind": "method",
+    "language": "cpp",
+    "name": "bump",
+    "parent": "sample.cpp::stats::Counter#15",
+    "qualified_name": "stats::Counter::bump",
+    "signature": "int Counter::bump()",
+    "span": {
+      "end_byte": 411,
+      "end_col": 1,
+      "end_line": 26,
+      "start_byte": 366,
+      "start_col": 0,
+      "start_line": 24
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::stats::Count#28",
+    "kind": "type_alias",
+    "language": "cpp",
+    "name": "Count",
+    "parent": "sample.cpp::stats#3",
+    "qualified_name": "stats::Count",
+    "signature": "using Count = int;",
+    "span": {
+      "end_byte": 431,
+      "end_col": 18,
+      "end_line": 28,
+      "start_byte": 413,
+      "start_col": 0,
+      "start_line": 28
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::stats::identity#30",
+    "kind": "function",
+    "language": "cpp",
+    "name": "identity",
+    "parent": "sample.cpp::stats#3",
+    "qualified_name": "stats::identity",
+    "signature": "template <typename T>\nT identity(T value)",
+    "span": {
+      "end_byte": 496,
+      "end_col": 1,
+      "end_line": 33,
+      "start_byte": 433,
+      "start_col": 0,
+      "start_line": 30
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.cpp",
+    "id": "sample.cpp::stats::total#35",
+    "kind": "function",
+    "language": "cpp",
+    "name": "total",
+    "parent": "sample.cpp::stats#3",
+    "qualified_name": "stats::total",
+    "signature": "Count total(Counter &counter)",
+    "span": {
+      "end_byte": 568,
+      "end_col": 1,
+      "end_line": 37,
+      "start_byte": 498,
+      "start_col": 0,
+      "start_line": 35
+    }
+  }
+]

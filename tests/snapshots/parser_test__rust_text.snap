@@ -1,0 +1,20 @@
+---
+source: tests/parser_test.rs
+expression: "skeleton(language, &[])"
+---
+sample.rs
+   3 mod stats
+   4 pub type Item = i32;
+   6 pub enum Status {
+             Ready,
+             Full,
+         }
+    /// Stores the value displayed by the counter.
+  13 pub struct Counter {
+         value: Item,
+     }
+  17 pub trait Value
+  18 fn read(&self) -> Item;
+  22 fn read(&self) -> Item
+  28 pub fn add(&mut self, item: Item)
+  33 pub fn total(counter: &Counter) -> Item

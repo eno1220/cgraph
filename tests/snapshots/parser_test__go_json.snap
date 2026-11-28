@@ -1,0 +1,219 @@
+---
+source: tests/parser_test.rs
+expression: "serde_json::to_string_pretty(&json).unwrap()"
+---
+[
+  {
+    "children": [
+      "sample.go::stats#1"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.go",
+    "id": "sample.go::<file>#1",
+    "kind": "module",
+    "language": "go",
+    "name": "sample.go",
+    "parent": null,
+    "qualified_name": "sample.go",
+    "signature": "",
+    "span": {
+      "end_byte": 471,
+      "end_col": 0,
+      "end_line": 35,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [
+      "sample.go::stats::Count#5",
+      "sample.go::stats::Counter#8",
+      "sample.go::stats::Value#13",
+      "sample.go::stats::New#17",
+      "sample.go::stats::Show#32"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.go",
+    "id": "sample.go::stats#1",
+    "kind": "module",
+    "language": "go",
+    "name": "stats",
+    "parent": "sample.go::<file>#1",
+    "qualified_name": "stats",
+    "signature": "package stats",
+    "span": {
+      "end_byte": 13,
+      "end_col": 13,
+      "end_line": 1,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.go",
+    "id": "sample.go::stats::Count#5",
+    "kind": "type_alias",
+    "language": "go",
+    "name": "Count",
+    "parent": "sample.go::stats#1",
+    "qualified_name": "stats::Count",
+    "signature": "type Count int",
+    "span": {
+      "end_byte": 43,
+      "end_col": 14,
+      "end_line": 5,
+      "start_byte": 29,
+      "start_col": 0,
+      "start_line": 5
+    }
+  },
+  {
+    "children": [
+      "sample.go::stats::Counter::Read#21",
+      "sample.go::stats::Counter::Add#25"
+    ],
+    "doc_comment": "// Counter stores the current value.",
+    "file_path": "sample.go",
+    "id": "sample.go::stats::Counter#8",
+    "kind": "struct",
+    "language": "go",
+    "name": "Counter",
+    "parent": "sample.go::stats#1",
+    "qualified_name": "stats::Counter",
+    "signature": "type Counter struct {\n    value Count\n    limit Count\n}",
+    "span": {
+      "end_byte": 137,
+      "end_col": 1,
+      "end_line": 11,
+      "start_byte": 82,
+      "start_col": 0,
+      "start_line": 8
+    }
+  },
+  {
+    "children": [
+      "sample.go::stats::Value::Read#14"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.go",
+    "id": "sample.go::stats::Value#13",
+    "kind": "trait",
+    "language": "go",
+    "name": "Value",
+    "parent": "sample.go::stats#1",
+    "qualified_name": "stats::Value",
+    "signature": "type Value interface {\n    Read() Count\n}",
+    "span": {
+      "end_byte": 180,
+      "end_col": 1,
+      "end_line": 15,
+      "start_byte": 139,
+      "start_col": 0,
+      "start_line": 13
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.go",
+    "id": "sample.go::stats::Value::Read#14",
+    "kind": "method",
+    "language": "go",
+    "name": "Read",
+    "parent": "sample.go::stats::Value#13",
+    "qualified_name": "stats::Value::Read",
+    "signature": "Read() Count",
+    "span": {
+      "end_byte": 178,
+      "end_col": 16,
+      "end_line": 14,
+      "start_byte": 166,
+      "start_col": 4,
+      "start_line": 14
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.go",
+    "id": "sample.go::stats::New#17",
+    "kind": "function",
+    "language": "go",
+    "name": "New",
+    "parent": "sample.go::stats#1",
+    "qualified_name": "stats::New",
+    "signature": "func New(limit Count) *Counter",
+    "span": {
+      "end_byte": 250,
+      "end_col": 1,
+      "end_line": 19,
+      "start_byte": 182,
+      "start_col": 0,
+      "start_line": 17
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.go",
+    "id": "sample.go::stats::Counter::Read#21",
+    "kind": "method",
+    "language": "go",
+    "name": "Read",
+    "parent": "sample.go::stats::Counter#8",
+    "qualified_name": "stats::Counter::Read",
+    "signature": "func (c *Counter) Read() Count",
+    "span": {
+      "end_byte": 305,
+      "end_col": 1,
+      "end_line": 23,
+      "start_byte": 252,
+      "start_col": 0,
+      "start_line": 21
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.go",
+    "id": "sample.go::stats::Counter::Add#25",
+    "kind": "method",
+    "language": "go",
+    "name": "Add",
+    "parent": "sample.go::stats::Counter#8",
+    "qualified_name": "stats::Counter::Add",
+    "signature": "func (c *Counter) Add(n Count)",
+    "span": {
+      "end_byte": 417,
+      "end_col": 1,
+      "end_line": 30,
+      "start_byte": 307,
+      "start_col": 0,
+      "start_line": 25
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.go",
+    "id": "sample.go::stats::Show#32",
+    "kind": "function",
+    "language": "go",
+    "name": "Show",
+    "parent": "sample.go::stats#1",
+    "qualified_name": "stats::Show",
+    "signature": "func Show(c *Counter)",
+    "span": {
+      "end_byte": 470,
+      "end_col": 1,
+      "end_line": 34,
+      "start_byte": 419,
+      "start_col": 0,
+      "start_line": 32
+    }
+  }
+]

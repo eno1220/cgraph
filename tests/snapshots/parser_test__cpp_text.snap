@@ -1,0 +1,24 @@
+---
+source: tests/parser_test.rs
+expression: "skeleton(language, &[])"
+---
+sample.cpp
+   3 namespace stats
+   5 struct Item {
+         int value;
+     }
+   9 class Base {
+     public:
+         virtual int value() const = 0;
+     }
+  11 virtual int value() const = 0;
+    /// Counter with a configurable initial value.
+  15 class Counter : public Base
+  17 explicit Counter(int value) : current(value)
+  18 int value() const override
+  19 int bump();
+  24 int Counter::bump()
+  28 using Count = int;
+  30 template <typename T>
+     T identity(T value)
+  35 Count total(Counter &counter)

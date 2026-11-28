@@ -1,0 +1,14 @@
+---
+source: tests/parser_test.rs
+expression: "skeleton(language, &[])"
+---
+helper.ts
+   1 export function helper(): string
+
+sample.tsx
+   3 export interface Renderer
+   4 render(): string
+   7 export type Label = string;
+   9 export class View implements Renderer
+  10 render(): Label
+  15 export const runTs = () =>

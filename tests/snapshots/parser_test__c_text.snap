@@ -1,0 +1,25 @@
+---
+source: tests/parser_test.rs
+expression: "skeleton(language, &[])"
+---
+sample.c
+   4 #define LIMIT 10
+   5 #define ABS(n) ((n) < 0 ? -(n) : (n))
+    /// Current counter state.
+   8 typedef struct Counter {
+         int value;
+         int limit;
+     } Counter;
+   8 struct Counter {
+         int value;
+         int limit;
+     }
+  13 enum Status {
+         READY,
+         FULL,
+     }
+  18 static int clamp(int value);
+    /// Initialize an empty counter.
+  21 void reset(Counter *counter)
+  26 static int clamp(int value)
+  31 enum Status add(Counter *counter, int value)

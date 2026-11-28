@@ -1,0 +1,217 @@
+---
+source: tests/parser_test.rs
+expression: "serde_json::to_string_pretty(&json).unwrap()"
+---
+[
+  {
+    "children": [
+      "sample.c::LIMIT#4",
+      "sample.c::ABS#5",
+      "sample.c::Counter#8",
+      "sample.c::Status#13",
+      "sample.c::clamp#18",
+      "sample.c::reset#21",
+      "sample.c::clamp#26",
+      "sample.c::add#31"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.c",
+    "id": "sample.c::<file>#1",
+    "kind": "module",
+    "language": "c",
+    "name": "sample.c",
+    "parent": null,
+    "qualified_name": "sample.c",
+    "signature": "",
+    "span": {
+      "end_byte": 652,
+      "end_col": 0,
+      "end_line": 35,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.c",
+    "id": "sample.c::LIMIT#4",
+    "kind": "macro",
+    "language": "c",
+    "name": "LIMIT",
+    "parent": "sample.c::<file>#1",
+    "qualified_name": "LIMIT",
+    "signature": "#define LIMIT 10",
+    "span": {
+      "end_byte": 58,
+      "end_col": 0,
+      "end_line": 5,
+      "start_byte": 41,
+      "start_col": 0,
+      "start_line": 4
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.c",
+    "id": "sample.c::ABS#5",
+    "kind": "macro",
+    "language": "c",
+    "name": "ABS",
+    "parent": "sample.c::<file>#1",
+    "qualified_name": "ABS",
+    "signature": "#define ABS(n) ((n) < 0 ? -(n) : (n))",
+    "span": {
+      "end_byte": 96,
+      "end_col": 0,
+      "end_line": 6,
+      "start_byte": 58,
+      "start_col": 0,
+      "start_line": 5
+    }
+  },
+  {
+    "children": [
+      "sample.c::Counter::Counter#8"
+    ],
+    "doc_comment": "/// Current counter state.",
+    "file_path": "sample.c",
+    "id": "sample.c::Counter#8",
+    "kind": "type_alias",
+    "language": "c",
+    "name": "Counter",
+    "parent": "sample.c::<file>#1",
+    "qualified_name": "Counter",
+    "signature": "typedef struct Counter {\n    int value;\n    int limit;\n} Counter;",
+    "span": {
+      "end_byte": 189,
+      "end_col": 10,
+      "end_line": 11,
+      "start_byte": 124,
+      "start_col": 0,
+      "start_line": 8
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.c",
+    "id": "sample.c::Counter::Counter#8",
+    "kind": "struct",
+    "language": "c",
+    "name": "Counter",
+    "parent": "sample.c::Counter#8",
+    "qualified_name": "Counter::Counter",
+    "signature": "struct Counter {\n    int value;\n    int limit;\n}",
+    "span": {
+      "end_byte": 180,
+      "end_col": 1,
+      "end_line": 11,
+      "start_byte": 132,
+      "start_col": 8,
+      "start_line": 8
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.c",
+    "id": "sample.c::Status#13",
+    "kind": "enum",
+    "language": "c",
+    "name": "Status",
+    "parent": "sample.c::<file>#1",
+    "qualified_name": "Status",
+    "signature": "enum Status {\n    READY,\n    FULL,\n}",
+    "span": {
+      "end_byte": 227,
+      "end_col": 1,
+      "end_line": 16,
+      "start_byte": 191,
+      "start_col": 0,
+      "start_line": 13
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.c",
+    "id": "sample.c::clamp#18",
+    "kind": "function",
+    "language": "c",
+    "name": "clamp",
+    "parent": "sample.c::<file>#1",
+    "qualified_name": "clamp",
+    "signature": "static int clamp(int value);",
+    "span": {
+      "end_byte": 258,
+      "end_col": 28,
+      "end_line": 18,
+      "start_byte": 230,
+      "start_col": 0,
+      "start_line": 18
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": "/// Initialize an empty counter.",
+    "file_path": "sample.c",
+    "id": "sample.c::reset#21",
+    "kind": "function",
+    "language": "c",
+    "name": "reset",
+    "parent": "sample.c::<file>#1",
+    "qualified_name": "reset",
+    "signature": "void reset(Counter *counter)",
+    "span": {
+      "end_byte": 377,
+      "end_col": 1,
+      "end_line": 24,
+      "start_byte": 293,
+      "start_col": 0,
+      "start_line": 21
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.c",
+    "id": "sample.c::clamp#26",
+    "kind": "function",
+    "language": "c",
+    "name": "clamp",
+    "parent": "sample.c::<file>#1",
+    "qualified_name": "clamp",
+    "signature": "static int clamp(int value)",
+    "span": {
+      "end_byte": 489,
+      "end_col": 1,
+      "end_line": 29,
+      "start_byte": 379,
+      "start_col": 0,
+      "start_line": 26
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.c",
+    "id": "sample.c::add#31",
+    "kind": "function",
+    "language": "c",
+    "name": "add",
+    "parent": "sample.c::<file>#1",
+    "qualified_name": "add",
+    "signature": "enum Status add(Counter *counter, int value)",
+    "span": {
+      "end_byte": 651,
+      "end_col": 1,
+      "end_line": 34,
+      "start_byte": 491,
+      "start_col": 0,
+      "start_line": 31
+    }
+  }
+]

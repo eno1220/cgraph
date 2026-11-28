@@ -1,0 +1,241 @@
+---
+source: tests/parser_test.rs
+expression: "serde_json::to_string_pretty(&json).unwrap()"
+---
+[
+  {
+    "children": [
+      "sample.kt::client#1"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.kt",
+    "id": "sample.kt::<file>#1",
+    "kind": "module",
+    "language": "kotlin",
+    "name": "sample.kt",
+    "parent": null,
+    "qualified_name": "sample.kt",
+    "signature": "",
+    "span": {
+      "end_byte": 262,
+      "end_col": 0,
+      "end_line": 17,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [
+      "sample.kt::client::Renderer#4",
+      "sample.kt::client::View#8",
+      "sample.kt::client::runKotlin#16"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.kt",
+    "id": "sample.kt::client#1",
+    "kind": "module",
+    "language": "kotlin",
+    "name": "client",
+    "parent": "sample.kt::<file>#1",
+    "qualified_name": "client",
+    "signature": "package client",
+    "span": {
+      "end_byte": 14,
+      "end_col": 14,
+      "end_line": 1,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [
+      "sample.kt::client::Renderer::render#5"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.kt",
+    "id": "sample.kt::client::Renderer#4",
+    "kind": "trait",
+    "language": "kotlin",
+    "name": "Renderer",
+    "parent": "sample.kt::client#1",
+    "qualified_name": "client::Renderer",
+    "signature": "interface Renderer",
+    "span": {
+      "end_byte": 82,
+      "end_col": 1,
+      "end_line": 6,
+      "start_byte": 38,
+      "start_col": 0,
+      "start_line": 4
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.kt",
+    "id": "sample.kt::client::Renderer::render#5",
+    "kind": "method",
+    "language": "kotlin",
+    "name": "render",
+    "parent": "sample.kt::client::Renderer#4",
+    "qualified_name": "client::Renderer::render",
+    "signature": "fun render(): Int",
+    "span": {
+      "end_byte": 80,
+      "end_col": 21,
+      "end_line": 5,
+      "start_byte": 63,
+      "start_col": 4,
+      "start_line": 5
+    }
+  },
+  {
+    "children": [
+      "sample.kt::client::View::render#9",
+      "sample.kt::client::View::refresh#11"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.kt",
+    "id": "sample.kt::client::View#8",
+    "kind": "class",
+    "language": "kotlin",
+    "name": "View",
+    "parent": "sample.kt::client#1",
+    "qualified_name": "client::View",
+    "signature": "class View : Renderer",
+    "span": {
+      "end_byte": 212,
+      "end_col": 1,
+      "end_line": 14,
+      "start_byte": 84,
+      "start_col": 0,
+      "start_line": 8
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.kt",
+    "id": "sample.kt::client::View::render#9",
+    "kind": "method",
+    "language": "kotlin",
+    "name": "render",
+    "parent": "sample.kt::client::View#8",
+    "qualified_name": "client::View::render",
+    "signature": "override fun render(): Int",
+    "span": {
+      "end_byte": 149,
+      "end_col": 41,
+      "end_line": 9,
+      "start_byte": 112,
+      "start_col": 4,
+      "start_line": 9
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.kt",
+    "id": "sample.kt::client::View::refresh#11",
+    "kind": "method",
+    "language": "kotlin",
+    "name": "refresh",
+    "parent": "sample.kt::client::View#8",
+    "qualified_name": "client::View::refresh",
+    "signature": "fun refresh(): Int",
+    "span": {
+      "end_byte": 210,
+      "end_col": 5,
+      "end_line": 13,
+      "start_byte": 155,
+      "start_col": 4,
+      "start_line": 11
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.kt",
+    "id": "sample.kt::client::runKotlin#16",
+    "kind": "function",
+    "language": "kotlin",
+    "name": "runKotlin",
+    "parent": "sample.kt::client#1",
+    "qualified_name": "client::runKotlin",
+    "signature": "fun runKotlin(view: View): Int",
+    "span": {
+      "end_byte": 261,
+      "end_col": 47,
+      "end_line": 16,
+      "start_byte": 214,
+      "start_col": 0,
+      "start_line": 16
+    }
+  },
+  {
+    "children": [
+      "value.kt::support#1"
+    ],
+    "doc_comment": null,
+    "file_path": "value.kt",
+    "id": "value.kt::<file>#1",
+    "kind": "module",
+    "language": "kotlin",
+    "name": "value.kt",
+    "parent": null,
+    "qualified_name": "value.kt",
+    "signature": "",
+    "span": {
+      "end_byte": 40,
+      "end_col": 0,
+      "end_line": 4,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [
+      "value.kt::support::helper#3"
+    ],
+    "doc_comment": null,
+    "file_path": "value.kt",
+    "id": "value.kt::support#1",
+    "kind": "module",
+    "language": "kotlin",
+    "name": "support",
+    "parent": "value.kt::<file>#1",
+    "qualified_name": "support",
+    "signature": "package support",
+    "span": {
+      "end_byte": 15,
+      "end_col": 15,
+      "end_line": 1,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "value.kt",
+    "id": "value.kt::support::helper#3",
+    "kind": "function",
+    "language": "kotlin",
+    "name": "helper",
+    "parent": "value.kt::support#1",
+    "qualified_name": "support::helper",
+    "signature": "fun helper(): Int",
+    "span": {
+      "end_byte": 39,
+      "end_col": 22,
+      "end_line": 3,
+      "start_byte": 17,
+      "start_col": 0,
+      "start_line": 3
+    }
+  }
+]

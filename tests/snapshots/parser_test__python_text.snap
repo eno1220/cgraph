@@ -1,0 +1,16 @@
+---
+source: tests/parser_test.rs
+expression: "skeleton(language, &[])"
+---
+helper.py
+   1 def helper() -> int:
+
+sample.py
+   3 class Base:
+   4 def run(self) -> int:
+   7 class View(Base):
+   8 async def render(self) -> int:
+    # Called by the CLI.
+  12 @staticmethod
+         def refresh() -> int:
+  16 def run_py(view: View) -> int:

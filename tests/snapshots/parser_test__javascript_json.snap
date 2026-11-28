@@ -1,0 +1,197 @@
+---
+source: tests/parser_test.rs
+expression: "serde_json::to_string_pretty(&json).unwrap()"
+---
+[
+  {
+    "children": [
+      "helper.mjs::helper#1"
+    ],
+    "doc_comment": null,
+    "file_path": "helper.mjs",
+    "id": "helper.mjs::<file>#1",
+    "kind": "module",
+    "language": "javascript",
+    "name": "helper.mjs",
+    "parent": null,
+    "qualified_name": "helper.mjs",
+    "signature": "",
+    "span": {
+      "end_byte": 42,
+      "end_col": 0,
+      "end_line": 4,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "helper.mjs",
+    "id": "helper.mjs::helper#1",
+    "kind": "function",
+    "language": "javascript",
+    "name": "helper",
+    "parent": "helper.mjs::<file>#1",
+    "qualified_name": "helper",
+    "signature": "export function helper()",
+    "span": {
+      "end_byte": 41,
+      "end_col": 1,
+      "end_line": 3,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [
+      "sample.jsx::Base#3",
+      "sample.jsx::View#9",
+      "sample.jsx::runJs#16"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.jsx",
+    "id": "sample.jsx::<file>#1",
+    "kind": "module",
+    "language": "javascript",
+    "name": "sample.jsx",
+    "parent": null,
+    "qualified_name": "sample.jsx",
+    "signature": "",
+    "span": {
+      "end_byte": 269,
+      "end_col": 0,
+      "end_line": 17,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [
+      "sample.jsx::Base::getValue#4"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.jsx",
+    "id": "sample.jsx::Base#3",
+    "kind": "class",
+    "language": "javascript",
+    "name": "Base",
+    "parent": "sample.jsx::<file>#1",
+    "qualified_name": "Base",
+    "signature": "export class Base",
+    "span": {
+      "end_byte": 101,
+      "end_col": 1,
+      "end_line": 7,
+      "start_byte": 40,
+      "start_col": 0,
+      "start_line": 3
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.jsx",
+    "id": "sample.jsx::Base::getValue#4",
+    "kind": "method",
+    "language": "javascript",
+    "name": "getValue",
+    "parent": "sample.jsx::Base#3",
+    "qualified_name": "Base::getValue",
+    "signature": "getValue()",
+    "span": {
+      "end_byte": 99,
+      "end_col": 3,
+      "end_line": 6,
+      "start_byte": 62,
+      "start_col": 2,
+      "start_line": 4
+    }
+  },
+  {
+    "children": [
+      "sample.jsx::View::render#10",
+      "sample.jsx::View::refresh#14"
+    ],
+    "doc_comment": null,
+    "file_path": "sample.jsx",
+    "id": "sample.jsx::View#9",
+    "kind": "class",
+    "language": "javascript",
+    "name": "View",
+    "parent": "sample.jsx::<file>#1",
+    "qualified_name": "View",
+    "signature": "export class View extends Base",
+    "span": {
+      "end_byte": 231,
+      "end_col": 1,
+      "end_line": 15,
+      "start_byte": 103,
+      "start_col": 0,
+      "start_line": 9
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.jsx",
+    "id": "sample.jsx::View::render#10",
+    "kind": "method",
+    "language": "javascript",
+    "name": "render",
+    "parent": "sample.jsx::View#9",
+    "qualified_name": "View::render",
+    "signature": "render()",
+    "span": {
+      "end_byte": 195,
+      "end_col": 3,
+      "end_line": 12,
+      "start_byte": 138,
+      "start_col": 2,
+      "start_line": 10
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.jsx",
+    "id": "sample.jsx::View::refresh#14",
+    "kind": "method",
+    "language": "javascript",
+    "name": "refresh",
+    "parent": "sample.jsx::View#9",
+    "qualified_name": "View::refresh",
+    "signature": "refresh = () =>",
+    "span": {
+      "end_byte": 228,
+      "end_col": 31,
+      "end_line": 14,
+      "start_byte": 199,
+      "start_col": 2,
+      "start_line": 14
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "sample.jsx",
+    "id": "sample.jsx::runJs#16",
+    "kind": "function",
+    "language": "javascript",
+    "name": "runJs",
+    "parent": "sample.jsx::<file>#1",
+    "qualified_name": "runJs",
+    "signature": "export const runJs = () =>",
+    "span": {
+      "end_byte": 268,
+      "end_col": 36,
+      "end_line": 16,
+      "start_byte": 232,
+      "start_col": 0,
+      "start_line": 16
+    }
+  }
+]

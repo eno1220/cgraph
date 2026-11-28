@@ -1,0 +1,176 @@
+---
+source: tests/parser_test.rs
+expression: "serde_json::to_string_pretty(&json).unwrap()"
+---
+[
+  {
+    "children": [
+      "Sample.swift::Renderer#3",
+      "Sample.swift::View#7",
+      "Sample.swift::helper#19",
+      "Sample.swift::runSwift#20"
+    ],
+    "doc_comment": null,
+    "file_path": "Sample.swift",
+    "id": "Sample.swift::<file>#1",
+    "kind": "module",
+    "language": "swift",
+    "name": "Sample.swift",
+    "parent": null,
+    "qualified_name": "Sample.swift",
+    "signature": "",
+    "span": {
+      "end_byte": 314,
+      "end_col": 0,
+      "end_line": 21,
+      "start_byte": 0,
+      "start_col": 0,
+      "start_line": 1
+    }
+  },
+  {
+    "children": [
+      "Sample.swift::Renderer::render#4"
+    ],
+    "doc_comment": null,
+    "file_path": "Sample.swift",
+    "id": "Sample.swift::Renderer#3",
+    "kind": "trait",
+    "language": "swift",
+    "name": "Renderer",
+    "parent": "Sample.swift::<file>#1",
+    "qualified_name": "Renderer",
+    "signature": "protocol Renderer",
+    "span": {
+      "end_byte": 65,
+      "end_col": 1,
+      "end_line": 5,
+      "start_byte": 19,
+      "start_col": 0,
+      "start_line": 3
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "Sample.swift",
+    "id": "Sample.swift::Renderer::render#4",
+    "kind": "method",
+    "language": "swift",
+    "name": "render",
+    "parent": "Sample.swift::Renderer#3",
+    "qualified_name": "Renderer::render",
+    "signature": "func render() -> Int",
+    "span": {
+      "end_byte": 63,
+      "end_col": 24,
+      "end_line": 4,
+      "start_byte": 43,
+      "start_col": 4,
+      "start_line": 4
+    }
+  },
+  {
+    "children": [
+      "Sample.swift::View::render#8",
+      "Sample.swift::View::refresh#14"
+    ],
+    "doc_comment": null,
+    "file_path": "Sample.swift",
+    "id": "Sample.swift::View#7",
+    "kind": "struct",
+    "language": "swift",
+    "name": "View",
+    "parent": "Sample.swift::<file>#1",
+    "qualified_name": "View",
+    "signature": "struct View: Renderer",
+    "span": {
+      "end_byte": 149,
+      "end_col": 1,
+      "end_line": 11,
+      "start_byte": 67,
+      "start_col": 0,
+      "start_line": 7
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "Sample.swift",
+    "id": "Sample.swift::View::render#8",
+    "kind": "method",
+    "language": "swift",
+    "name": "render",
+    "parent": "Sample.swift::View#7",
+    "qualified_name": "View::render",
+    "signature": "func render() -> Int",
+    "span": {
+      "end_byte": 147,
+      "end_col": 5,
+      "end_line": 10,
+      "start_byte": 95,
+      "start_col": 4,
+      "start_line": 8
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "Sample.swift",
+    "id": "Sample.swift::View::refresh#14",
+    "kind": "method",
+    "language": "swift",
+    "name": "refresh",
+    "parent": "Sample.swift::View#7",
+    "qualified_name": "View::refresh",
+    "signature": "func refresh() -> Int",
+    "span": {
+      "end_byte": 230,
+      "end_col": 5,
+      "end_line": 16,
+      "start_byte": 172,
+      "start_col": 4,
+      "start_line": 14
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "Sample.swift",
+    "id": "Sample.swift::helper#19",
+    "kind": "function",
+    "language": "swift",
+    "name": "helper",
+    "parent": "Sample.swift::<file>#1",
+    "qualified_name": "helper",
+    "signature": "func helper() -> Int",
+    "span": {
+      "end_byte": 261,
+      "end_col": 27,
+      "end_line": 19,
+      "start_byte": 234,
+      "start_col": 0,
+      "start_line": 19
+    }
+  },
+  {
+    "children": [],
+    "doc_comment": null,
+    "file_path": "Sample.swift",
+    "id": "Sample.swift::runSwift#20",
+    "kind": "function",
+    "language": "swift",
+    "name": "runSwift",
+    "parent": "Sample.swift::<file>#1",
+    "qualified_name": "runSwift",
+    "signature": "func runSwift(view: View) -> Int",
+    "span": {
+      "end_byte": 313,
+      "end_col": 51,
+      "end_line": 20,
+      "start_byte": 262,
+      "start_col": 0,
+      "start_line": 20
+    }
+  }
+]

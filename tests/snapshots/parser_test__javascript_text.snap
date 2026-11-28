@@ -1,0 +1,14 @@
+---
+source: tests/parser_test.rs
+expression: "skeleton(language, &[])"
+---
+helper.mjs
+   1 export function helper()
+
+sample.jsx
+   3 export class Base
+   4 getValue()
+   9 export class View extends Base
+  10 render()
+  14 refresh = () =>
+  16 export const runJs = () =>
